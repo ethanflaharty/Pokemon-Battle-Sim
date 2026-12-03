@@ -18,12 +18,12 @@ func main() {
 		log.Fatal(err)
 	}
 
-	wild, err := pokemondata.GetPokemon("Venusaur")
+	wild, err := pokemondata.GetPokemon("Bulbasaur")
 	if err != nil {
 		log.Fatalf("err: %v", err)
 	}
 
-	ally, err := pokemondata.GetPokemon("Charmander")
+	ally, err := pokemondata.GetPokemon("Bulbasaur")
 	if err != nil {
 		log.Fatalf("err: %v", err)
 	}
@@ -38,12 +38,12 @@ func main() {
 		log.Fatalf("err: %v", err)
 	}
 
-	pound, err := pokemondata.GetMove("Pound")
+	grassyTerrain, err := pokemondata.GetMove("Grassy Terrain")
 	if err != nil {
 		log.Fatalf("err: %v", err)
 	}
 
-	quickAttack, err := pokemondata.GetMove("Quick Attack")
+	grassyGlide, err := pokemondata.GetMove("Grassy Glide")
 	if err != nil {
 		log.Fatalf("err: %v", err)
 	}
@@ -52,6 +52,7 @@ func main() {
 	wild.Moves = []pokemondata.Move{
 		scratch,
 		ember,
+		grassyGlide,
 	}
 
 	if !wild.ValidateEVs() {
@@ -68,8 +69,8 @@ func main() {
 	ally.Moves = []pokemondata.Move{
 		scratch,
 		ember,
-		pound,
-		quickAttack,
+		grassyTerrain,
+		grassyGlide,
 	}
 
 	if !ally.ValidateEVs() {

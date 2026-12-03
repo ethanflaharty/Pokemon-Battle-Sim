@@ -58,7 +58,22 @@ type TurnAction struct {
 	MoveIndex int
 }
 
-func CheckPriority(first, second *pokemondata.Pokemon, firstMove, secondMove pokemondata.Move) (*pokemondata.Pokemon, *pokemondata.Pokemon) {
+func CheckPriority(first, second *pokemondata.Pokemon, firstMove, secondMove *pokemondata.Move, bs battledata.BattleState) (*pokemondata.Pokemon, *pokemondata.Pokemon) {
+	if bs.Conditions.Terrain == battledata.Grassy {
+		if firstMove.Name == "Grassy Glide" {
+			firstMove.Priority = 1
+		}
+		if secondMove.Name == "Grassy Glide" {
+			secondMove.Priority = 1
+		}
+	}
+	if firstMove.Name == "Grassy Glide" && bs.Conditions.Terrain != battledata.Grassy {
+		firstMove.Priority = 0
+	}
+	if secondMove.Name == "Grassy Glide" && bs.Conditions.Terrain != battledata.Grassy {
+		secondMove.Priority = 0
+	}
+
 	if firstMove.Priority > 5 {
 		firstMove.Priority = 5
 	} else if firstMove.Priority < -7 {
@@ -118,7 +133,7 @@ func BattleSequence(ally, foe *pokemondata.Pokemon) {
 			secondAction = playerAction
 		}
 
-		first, second = CheckPriority(first, second, *firstAction.Move, *secondAction.Move)
+		first, second = CheckPriority(first, second, firstAction.Move, secondAction.Move, bs)
 		if first == ally {
 			firstAction = playerAction
 			secondAction = enemyAction
