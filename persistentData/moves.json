@@ -14,6 +14,7 @@
         "power": 80,
         "accuracy": 85,
         "pp": 20,
+        "priority": 0,
         "secondary": "None"
     },
     "Pay Day": {
@@ -107,7 +108,9 @@
         "category": "Status",
         "power": 0,
         "accuracy": 0,
-        "pp": 20
+        "pp": 20,
+        "priority": -6,
+        "secondary":"Not Implemented"
     },
     "Fly": {
         "type": "Flying",
@@ -301,7 +304,9 @@
         "category": "Status",
         "power": 0,
         "accuracy": 0,
-        "pp": 20
+        "pp": 20,
+        "priority": -6,
+        "secondary":"Not Implemented"
     },
     "Sing": {
         "type": "Normal",
@@ -457,7 +462,8 @@
         "power": 0,
         "accuracy": 100,
         "pp": 20,
-        "secondary": "Not Implemented"
+        "priority": -5,
+        "secondary":"Not Implemented"
     },
     "Seismic Toss": {
         "type": "Fighting",
@@ -670,6 +676,7 @@
         "power": 40,
         "accuracy": 100,
         "pp": 30,
+        "priority": 1,
         "secondary": "Not Implemented"
     },
     "Teleport": {
@@ -677,7 +684,9 @@
         "category": "Status",
         "power": 0,
         "accuracy": 0,
-        "pp": 20
+        "pp": 20,
+        "priority": -6,
+        "secondary":"Not Implemented"
     },
     "Night Shade": {
         "type": "Ghost",
@@ -1087,7 +1096,9 @@
         "category": "Status",
         "power": 0,
         "accuracy": 0,
-        "pp": 10
+        "pp": 10,
+        "priority": 4,
+        "secondary":"Not Implemented"
     },
     "Mach Punch": {
         "type": "Fighting",
@@ -1095,7 +1106,8 @@
         "power": 40,
         "accuracy": 100,
         "pp": 30,
-        "secondary": "Not Implemented"
+        "priority": 1,
+        "secondary":"Not Implemented"
     },
     "Scary Face": {
         "type": "Normal",
@@ -1176,7 +1188,9 @@
         "category": "Status",
         "power": 0,
         "accuracy": 0,
-        "pp": 5
+        "pp": 5,
+        "priority": 4,
+        "secondary":"Not Implemented"
     },
     "Bone Rush": {
         "type": "Ground",
@@ -1221,7 +1235,9 @@
         "category": "Status",
         "power": 0,
         "accuracy": 0,
-        "pp": 10
+        "pp": 10,
+        "priority": 4,
+        "secondary":"Not Implemented"
     },
     "Charm": {
         "type": "Fairy",
@@ -1468,7 +1484,8 @@
         "power": 0,
         "accuracy": 100,
         "pp": 20,
-        "secondary": "Not Implemented"
+        "priority": -5,
+        "secondary":"Not Implemented"
     },
     "Psych Up": {
         "type": "Normal",
@@ -1483,7 +1500,8 @@
         "power": 80,
         "accuracy": 100,
         "pp": 5,
-        "secondary": "Not Implemented"
+        "priority": 2,
+        "secondary":"Not Implemented"
     },
     "Ancient Power": {
         "type": "Rock",
@@ -1539,7 +1557,8 @@
         "power": 40,
         "accuracy": 100,
         "pp": 10,
-        "secondary": "Not Implemented"
+        "priority": 3,
+        "secondary":"Not Implemented"
     },
     "Uproar": {
         "type": "Normal",
@@ -1621,14 +1640,17 @@
         "power": 150,
         "accuracy": 100,
         "pp": 20,
-        "secondary": "Not Implemented"
+        "priority": -3,
+        "secondary":"Not Implemented"
     },
     "Follow Me": {
         "type": "Normal",
         "category": "Status",
         "power": 0,
         "accuracy": 0,
-        "pp": 20
+        "pp": 20,
+        "priority": 2,
+        "secondary":"Not Implemented"
     },
     "Charge": {
         "type": "Electric",
@@ -1649,7 +1671,9 @@
         "category": "Status",
         "power": 0,
         "accuracy": 0,
-        "pp": 20
+        "pp": 20,
+        "priority": 5,
+        "secondary":"Not Implemented"
     },
     "Trick": {
         "type": "Psychic",
@@ -2127,7 +2151,9 @@
         "category": "Physical",
         "power": 30,
         "accuracy": 100,
-        "pp": 10
+        "pp": 10,
+        "priority": 2,
+        "secondary":"Not Implemented"
     },
     "Pluck": {
         "type": "Flying",
@@ -2246,7 +2272,9 @@
         "category": "Physical",
         "power": 70,
         "accuracy": 100,
-        "pp": 5
+        "pp": 5,
+        "priority": 1,
+        "secondary":"Not Implemented"
     },
     "Toxic Spikes": {
         "type": "Poison",
@@ -2393,7 +2421,9 @@
         "category": "Special",
         "power": 40,
         "accuracy": 100,
-        "pp": 30
+        "pp": 30,
+        "priority": 1,
+        "secondary":"Not Implemented"
     },
     "Focus Blast": {
         "type": "Fighting",
@@ -2449,21 +2479,27 @@
         "category": "Physical",
         "power": 40,
         "accuracy": 100,
-        "pp": 30
+        "pp": 30,
+        "priority": 1,
+        "secondary":"Not Implemented"
     },
     "Avalanche": {
         "type": "Ice",
         "category": "Physical",
         "power": 60,
         "accuracy": 100,
-        "pp": 10
+        "pp": 10,
+        "priority": -4,
+        "secondary":"Not Implemented"
     },
     "Ice Shard": {
         "type": "Ice",
         "category": "Physical",
         "power": 40,
         "accuracy": 100,
-        "pp": 30
+        "pp": 30,
+        "priority": 1,
+        "secondary":"Not Implemented"
     },
     "Shadow Claw": {
         "type": "Ghost",
@@ -2498,7 +2534,9 @@
         "category": "Physical",
         "power": 40,
         "accuracy": 100,
-        "pp": 30
+        "pp": 30,
+        "priority": 1,
+        "secondary":"Not Implemented"
     },
     "Psycho Cut": {
         "type": "Psychic",
@@ -2533,7 +2571,9 @@
         "category": "Status",
         "power": 0,
         "accuracy": 0,
-        "pp": 5
+        "pp": 5,
+        "priority": -7,
+        "secondary":"Not Implemented"
     },
     "Draco Meteor": {
         "type": "Dragon",
@@ -2645,7 +2685,9 @@
         "category": "Physical",
         "power": 40,
         "accuracy": 100,
-        "pp": 20
+        "pp": 20,
+        "priority": 1,
+        "secondary":"Not Implemented"
     },
     "Attack Order": {
         "type": "Bug",
@@ -2722,7 +2764,9 @@
         "category": "Status",
         "power": 0,
         "accuracy": 0,
-        "pp": 10
+        "pp": 10,
+        "priority": 3,
+        "secondary":"Not Implemented"
     },
     "Guard Split": {
         "type": "Psychic",
@@ -2764,7 +2808,9 @@
         "category": "Status",
         "power": 0,
         "accuracy": 0,
-        "pp": 20
+        "pp": 20,
+        "priority": 2,
+        "secondary":"Not Implemented"
     },
     "Magic Room": {
         "type": "Psychic",
@@ -2904,14 +2950,18 @@
         "category": "Status",
         "power": 0,
         "accuracy": 0,
-        "pp": 15
+        "pp": 15,
+        "priority": 3,
+        "secondary":"Not Implemented"
     },
     "Ally Switch": {
         "type": "Psychic",
         "category": "Status",
         "power": 0,
         "accuracy": 0,
-        "pp": 15
+        "pp": 15,
+        "priority": 2,
+        "secondary":"Not Implemented"
     },
     "Scald": {
         "type": "Water",
@@ -2953,7 +3003,9 @@
         "category": "Physical",
         "power": 60,
         "accuracy": 90,
-        "pp": 10
+        "pp": 10,
+        "priority": -6,
+        "secondary":"Not Implemented"
     },
     "Incinerate": {
         "type": "Fire",
@@ -3058,7 +3110,9 @@
         "category": "Physical",
         "power": 60,
         "accuracy": 90,
-        "pp": 10
+        "pp": 10,
+        "priority": -6,
+        "secondary":"Not Implemented"
     },
     "Work Up": {
         "type": "Normal",
@@ -3275,7 +3329,9 @@
         "category": "Status",
         "power": 0,
         "accuracy": 0,
-        "pp": 10
+        "pp": 10,
+        "priority": 0,
+        "secondary":"Not Implemented"
     },
     "Misty Terrain": {
         "type": "Fairy",
@@ -3359,7 +3415,9 @@
         "category": "Special",
         "power": 15,
         "accuracy": 100,
-        "pp": 20
+        "pp": 20,
+        "priority": 1,
+        "secondary":"Not Implemented"
     },
     "Mystical Fire": {
         "type": "Fire",
@@ -3373,7 +3431,9 @@
         "category": "Status",
         "power": 0,
         "accuracy": 0,
-        "pp": 10
+        "pp": 10,
+        "priority": 4,
+        "secondary":"Not Implemented"
     },
     "Aromatic Mist": {
         "type": "Fairy",
@@ -3436,7 +3496,9 @@
         "category": "Status",
         "power": 0,
         "accuracy": 100,
-        "pp": 30
+        "pp": 30,
+        "priority": 1,
+        "secondary":"Not Implemented"
     },
     "Nuzzle": {
         "type": "Electric",
@@ -3499,14 +3561,18 @@
         "category": "Physical",
         "power": 90,
         "accuracy": 100,
-        "pp": 10
+        "pp": 10,
+        "priority": 2,
+        "secondary":"Not Implemented"
     },
     "Baneful Bunker": {
         "type": "Poison",
         "category": "Status",
         "power": 0,
         "accuracy": 0,
-        "pp": 10
+        "pp": 10,
+        "priority": 4,
+        "secondary":"Not Implemented"
     },
     "Spirit Shackle": {
         "type": "Ghost",
@@ -3681,7 +3747,9 @@
         "category": "Physical",
         "power": 40,
         "accuracy": 100,
-        "pp": 20
+        "pp": 20,
+        "priority": 1,
+        "secondary":"Not Implemented"
     },
     "Liquidation": {
         "type": "Water",
@@ -3919,7 +3987,9 @@
         "category": "Physical",
         "power": 55,
         "accuracy": 100,
-        "pp": 20
+        "pp": 20,
+        "priority": 0,
+        "secondary":"Not Implemented"
     },
     "Rising Voltage": {
         "type": "Electric",
@@ -4255,7 +4325,9 @@
         "category": "Status",
         "power": 0,
         "accuracy": 0,
-        "pp": 10
+        "pp": 10,
+        "priority": 4,
+        "secondary":"Not Implemented"
     },
     "Axe Kick": {
         "type": "Fighting",
@@ -4290,7 +4362,9 @@
         "category": "Physical",
         "power": 60,
         "accuracy": 100,
-        "pp": 15
+        "pp": 15,
+        "priority": 1,
+        "secondary":"Not Implemented"
     },
     "Spicy Extract": {
         "type": "Grass",
@@ -4822,7 +4896,9 @@
         "category": "Physical",
         "power": 100,
         "accuracy": 100,
-        "pp": 15
+        "pp": 15,
+        "priority": -3,
+        "secondary":"Not Implemented"
     },
     "Dragon Hammer": {
         "type": "Dragon",
@@ -4891,14 +4967,18 @@
         "category": "Status",
         "power": 0,
         "accuracy": 0,
-        "pp": 10
+        "pp": 10,
+        "priority": 4,
+        "secondary":"Not Implemented"
     },
     "Thunderclap": {
         "type": "Electric",
         "category": "Special",
         "power": 70,
         "accuracy": 100,
-        "pp": 5
+        "pp": 5,
+        "priority": 1,
+        "secondary":"Not Implemented"
     },
     "Mighty Cleave": {
         "type": "Rock",
@@ -4961,7 +5041,9 @@
         "category": "Physical",
         "power": 65,
         "accuracy": 100,
-        "pp": 15
+        "pp": 15,
+        "priority": 3,
+        "secondary":"Not Implemented"
     },
     "Malignant Chain": {
         "type": "Poison",

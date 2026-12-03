@@ -18,12 +18,12 @@ func main() {
 		log.Fatal(err)
 	}
 
-	wild, err := pokemondata.GetPokemon("Charmander")
+	wild, err := pokemondata.GetPokemon("Venusaur")
 	if err != nil {
 		log.Fatalf("err: %v", err)
 	}
 
-	ally, err := pokemondata.GetPokemon("Venusaur")
+	ally, err := pokemondata.GetPokemon("Charmander")
 	if err != nil {
 		log.Fatalf("err: %v", err)
 	}
@@ -39,6 +39,11 @@ func main() {
 	}
 
 	pound, err := pokemondata.GetMove("Pound")
+	if err != nil {
+		log.Fatalf("err: %v", err)
+	}
+
+	quickAttack, err := pokemondata.GetMove("Quick Attack")
 	if err != nil {
 		log.Fatalf("err: %v", err)
 	}
@@ -64,6 +69,7 @@ func main() {
 		scratch,
 		ember,
 		pound,
+		quickAttack,
 	}
 
 	if !ally.ValidateEVs() {

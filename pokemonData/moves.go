@@ -60,6 +60,10 @@ func CalculateStatusMove(user, target *Pokemon, move Move, bs *battledata.Battle
 	}
 }
 
+func Protect(p *Pokemon, bs *battledata.BattleState) {
+
+}
+
 func PsychicTerrain(bs *battledata.BattleState) {
 	switch bs.Conditions.Terrain {
 	case battledata.Psych:
