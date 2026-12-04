@@ -175,16 +175,16 @@ func BattleSequence(ally, foe *pokemondata.Pokemon) {
 
 		if ally.Protected == true {
 			ally.Protected = false
-			ally.ProtectedLastTurn = true
+			ally.ProtectedTurnCount++
 		} else {
-			ally.ProtectedLastTurn = false
+			ally.ProtectedTurnCount = 0
 		}
 
 		if foe.Protected == true {
 			foe.Protected = false
-			foe.ProtectedLastTurn = true
+			foe.ProtectedTurnCount++
 		} else {
-			foe.ProtectedLastTurn = false
+			foe.ProtectedTurnCount = 0
 		}
 	}
 }

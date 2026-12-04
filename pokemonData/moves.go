@@ -3,6 +3,7 @@ package pokemondata
 import (
 	"encoding/json"
 	"fmt"
+	"math"
 	"math/rand/v2"
 	"os"
 	battledata "pokemonBattleSim/battleSystem/battleData"
@@ -64,13 +65,20 @@ func CalculateStatusMove(user, target *Pokemon, move Move, bs *battledata.Battle
 }
 
 func Protect(p *Pokemon) {
-	if p.ProtectedLastTurn == true {
-		if rand.IntN(100) > 33 {
-			fmt.Println("But it failed!")
-			return
-		}
+	if p.ProtectedTurnCount >= 6 {
+		p.Protected = false
+		fmt.Println("But it failed!")
+		return
 	}
-	p.Protected = true
+
+	threshold := int(100.0 / math.Pow(3, float64(p.ProtectedTurnCount)))
+	if rand.IntN(100) < threshold {
+		p.Protected = true
+		return
+	}
+
+	p.Protected = false
+	fmt.Println("But it failed!")
 }
 
 func PsychicTerrain(bs *battledata.BattleState) {

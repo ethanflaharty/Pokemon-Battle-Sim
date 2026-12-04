@@ -81,8 +81,8 @@ type Pokemon struct {
 	Status      StatusCondition
 	StatusTurns int
 
-	Protected         bool
-	ProtectedLastTurn bool
+	Protected          bool
+	ProtectedTurnCount int
 
 	MaxHP     int
 	HP        int

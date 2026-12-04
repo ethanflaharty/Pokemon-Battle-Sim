@@ -370,7 +370,7 @@ func applyDamage(attacker, defender *pokemondata.Pokemon, move pokemondata.Move,
 	}
 
 	if defender.Protected == true {
-		fmt.Printf("%v protected itself!", defender.Name)
+		fmt.Printf("%v protected itself!\n", defender.Name)
 		return
 	}
 
