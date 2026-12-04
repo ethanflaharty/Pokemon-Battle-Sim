@@ -3,6 +3,7 @@ package pokemondata
 import (
 	"encoding/json"
 	"fmt"
+	"math/rand/v2"
 	"os"
 	battledata "pokemonBattleSim/battleSystem/battleData"
 )
@@ -63,6 +64,12 @@ func CalculateStatusMove(user, target *Pokemon, move Move, bs *battledata.Battle
 }
 
 func Protect(p *Pokemon) {
+	if p.ProtectedLastTurn == true {
+		if rand.IntN(100) > 33 {
+			fmt.Println("But it failed!")
+			return
+		}
+	}
 	p.Protected = true
 }
 
