@@ -172,5 +172,13 @@ func BattleSequence(ally, foe *pokemondata.Pokemon) {
 		if ally.HP > 0 && foe.HP > 0 && bs.Conditions.Terrain != battledata.Regular {
 			ProcessTerrain(ally, foe, &bs)
 		}
+
+		if ally.Protected == true {
+			ally.Protected = false
+		}
+
+		if foe.Protected == true {
+			foe.Protected = false
+		}
 	}
 }

@@ -55,13 +55,15 @@ func CalculateStatusMove(user, target *Pokemon, move Move, bs *battledata.Battle
 		MistyTerrain(bs)
 	case "Psychic Terrain":
 		PsychicTerrain(bs)
+	case "Protect":
+		Protect(user)
 	default:
 		fmt.Println("specified status move not implemented yet")
 	}
 }
 
-func Protect(p *Pokemon, bs *battledata.BattleState) {
-
+func Protect(p *Pokemon) {
+	p.Protected = true
 }
 
 func PsychicTerrain(bs *battledata.BattleState) {

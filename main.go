@@ -38,7 +38,7 @@ func main() {
 		log.Fatalf("err: %v", err)
 	}
 
-	grassyTerrain, err := pokemondata.GetMove("Grassy Terrain")
+	protect, err := pokemondata.GetMove("Protect")
 	if err != nil {
 		log.Fatalf("err: %v", err)
 	}
@@ -69,7 +69,7 @@ func main() {
 	ally.Moves = []pokemondata.Move{
 		scratch,
 		ember,
-		grassyTerrain,
+		protect,
 		grassyGlide,
 	}
 
